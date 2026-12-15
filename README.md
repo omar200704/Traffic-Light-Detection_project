@@ -15,7 +15,7 @@ Dataset Source: [Roboflow - LISA Traffic Light](https://app.roboflow.com/omar-ab
 
 ## Model
 - Architecture: YOLOv8n
-- Epochs: 50
+- Epochs: 30
 - Image Size: 640
 - Batch Size: 8
 
