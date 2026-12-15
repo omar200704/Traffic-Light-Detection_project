@@ -1,7 +1,7 @@
 # Traffic Light Detection 
 
 ## Project Overview
-This project focuses on detecting and classifying traffic lights using Deep Learning and Computer Vision.
+This project focuses on detecting and classifying traffic lights using Computer Vision Model.
 
 The model was trained using YOLOv8n and the LISA Traffic Light Dataset.
 
