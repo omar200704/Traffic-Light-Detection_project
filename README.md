@@ -1,4 +1,4 @@
-# Traffic Light Detection Using YOLOv8
+# Traffic Light Detection 
 
 ## Project Overview
 This project focuses on detecting and classifying traffic lights using Deep Learning and Computer Vision.
