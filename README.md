@@ -1,9 +1,9 @@
-# Traffic Light Detection 
+# 🚦 Traffic Light Detection
 
 ## Project Overview
 This project focuses on detecting and classifying traffic lights using Computer Vision Model.
-
-The model was trained using YOLOv8n and the LISA Traffic Light Dataset.
+The model was trained using YOLOv8n on the LISA Traffic Light Dataset to detect three traffic light classes: Green, Red, and Yellow.
+The project also includes an  Streamlit application for detecting traffic lights in images, camera photos, and videos, with live webcam support.
 
 ## Dataset
 The dataset contains three classes:
@@ -13,7 +13,7 @@ The dataset contains three classes:
 
 Dataset Source: [Roboflow - LISA Traffic Light](https://app.roboflow.com/omar-abass/lisa-traffic-light-y8v1p-nmdvn/1)
 
-## Model
+## Model Training
 - Architecture: YOLOv8n
 - Epochs: 30
 - Image Size: 640
@@ -28,13 +28,72 @@ Dataset Source: [Roboflow - LISA Traffic Light](https://app.roboflow.com/omar-ab
 | mAP50 | 94.99% |
 | mAP50-95 | 66.00% |
 
-## Project Files
-- `Traffic_Light_Detection.ipynb`: Data analysis, preprocessing, training, and evaluation.
-- `best.pt`: Trained YOLOv8 model.
+## Application Features
+- Image Upload Detection.
+- Camera Photo Detection.
+- Video Upload Detection.
+- Live Webcam Detection.
+- Confidence Score Display.
+- Detection Results Table.
+- Download Detection Images.
+
+## Project Structure
+
+```text
+Traffic-Light-Detection/
+│
+├── app.py
+├── best.pt
+├── requirements.txt
+├── README.md
+├── CONTRIBUTIONS.md
+├── traffic-light-detection-project.ipynb
+│
+├── model/
+│   ├── __init__.py
+│   ├── predict.py
+│   └── preprocess.py
+│
+├── img/
+│   └── traffic_light.jpg
+│
+└── .streamlit/
+    └── config.toml
+```
+
+## Installation and Usage
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/omar200704/Traffic-Light-Detection_project.git
+```
+
+2. Open the project folder:
+
+```bash
+cd Traffic-Light-Detection_project
+```
+
+3. Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the Streamlit application:
+
+```bash
+streamlit run app.py
+```
 
 ## Classes
-The model detects:
-- Green Traffic Light
-- Red Traffic Light
-- Yellow Traffic Light
 
+The model detects:
+- 🟢 Green Traffic Light
+- 🔴 Red Traffic Light
+- 🟡 Yellow Traffic Light
+
+## Team Contributions
+
+See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for team members' contributions.
