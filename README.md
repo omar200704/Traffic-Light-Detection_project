@@ -44,6 +44,10 @@ Dataset Source: [Roboflow - LISA Traffic Light](https://app.roboflow.com/omar-ab
 
 ![Traffic Light Detection App](app_screenshot.png)
 
+## Model Test image
+
+![Traffic Light Detection App](test_model_img.png)
+
 ## Project Structure
 
 ```text
