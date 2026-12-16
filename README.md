@@ -55,6 +55,7 @@ Traffic-Light-Detection/
 ├── README.md
 ├── CONTRIBUTIONS.md
 ├── traffic-light-detection-project.ipynb
+├── test_demo.ipynb
 │
 ├── model/
 │   ├── __init__.py
