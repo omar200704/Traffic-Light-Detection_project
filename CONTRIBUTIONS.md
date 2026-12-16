@@ -14,6 +14,6 @@
 - Tested the application .
 - Tested the trained YOLO model.
 - Reviewed the dataset and model evaluation results.
-- (streamlit app , test app,test_odel)Task
+- (streamlit app , test app,test_model)Task
 
 
