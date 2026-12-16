@@ -7,11 +7,13 @@
 - Extracted and exported the best trained model.
 - Show results on Note Book
 - Tested the application and its detection performance.
-- (Note book , Github )Task
-
+- (streamlit_app,Git hub,Note Book) Task
+  
 ## Rawda Elnagar
 - Developed the Streamlit application.
 - Tested the application .
 - Tested the trained YOLO model.
 - Reviewed the dataset and model evaluation results.
-- (app )Task
+- (Gardio app , test app,demo_app)Task
+
+
