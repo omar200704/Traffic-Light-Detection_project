@@ -36,6 +36,9 @@ Dataset Source: [Roboflow - LISA Traffic Light](https://app.roboflow.com/omar-ab
 - Confidence Score Display.
 - Detection Results Table.
 - Download Detection Images.
+##  Demo
+
+[Try the app here](https://traffic-light-detectionproject-ga3fzyr5bmrur5c9czwdv8.streamlit.app/)
 
 ## Project Structure
 
@@ -69,19 +72,13 @@ Traffic-Light-Detection/
 git clone https://github.com/omar200704/Traffic-Light-Detection_project.git
 ```
 
-2. Open the project folder:
-
-```bash
-cd Traffic-Light-Detection_project
-```
-
-3. Install the required libraries:
+2. Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the Streamlit application:
+3. Run the Streamlit application:
 
 ```bash
 streamlit run app.py
