@@ -14,6 +14,6 @@
 - Tested the application .
 - Tested the trained YOLO model.
 - Reviewed the dataset and model evaluation results.
-- (Gardio app , test app,demo_app)Task
+- (streamlit app , test app,test_odel)Task
 
 
